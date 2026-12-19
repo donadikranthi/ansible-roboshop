@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars:
-    ami_id: ami-0220d79f3f480ecf5
-    sg_id: sg-06cbfac048bc6f429  # My security group id
-    zone_id: "Z01986933OSMNS8YES912" 
+    ami_id: ami-0055977a6e828a4f4
+    sg_id: sg-064b3c4b59b777ca8  # My security group id
+    zone_id: "Z08761033I50XT6Z2AQ5R" 
     domain_name: "kranthi86s.fun"  ## we can pass domain name through command line using -e option
     instances:
     - mongodb
